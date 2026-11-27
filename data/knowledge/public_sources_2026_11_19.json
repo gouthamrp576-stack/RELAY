@@ -1,0 +1,26 @@
+[
+  {
+    "source_key": "ottawa-food-bank-donation-guidance",
+    "title": "Ottawa Food Bank donation guidance — RELAY curated summary",
+    "source_uri": "https://www.ottawafoodbank.ca/donate/donate-food/",
+    "source_version": "2026-11-19-summary-v1",
+    "is_synthetic": false,
+    "content_text": "# Ottawa Food Bank donation guidance\n\n## Provenance\nThis is a RELAY-authored summary of the Ottawa Food Bank's public Donate Food webpage, reviewed on November 19, 2026. It is a paraphrase, not the complete original policy. The review date is not a publication date supplied by the organization.\n\n## Donation categories\nThe organization requests nutritious shelf-stable donations. Listed examples include tinned fish, fruit and vegetables, nut spreads, dry pasta, pasta sauce and tomatoes in cans.\n\n## Perishable donations\nIts page identifies produce, bread, eggs, milk and frozen meat as perishable donation categories. Donors can deliver these to the warehouse or contact the organization to arrange collection of larger quantities.\n\n## Exclusions\nThe page excludes food cooked or baked in a household kitchen, opened products, food outside its original packaging and meat wrapped by individuals. Vitamins and non-prescription medicines are also excluded.\n\n## RELAY interpretation limits\nThis summary records published guidance. It does not establish today's receiving capacity, acceptance of a particular donation, or a confirmed collection appointment. A coordinator must verify those operational details separately."
+  },
+  {
+    "source_key": "second-harvest-business-donation-guidance",
+    "title": "Second Harvest business donation guidance — RELAY curated summary",
+    "source_uri": "https://www.secondharvest.ca/get-involved/donate-food",
+    "source_version": "2026-11-19-summary-v1",
+    "is_synthetic": false,
+    "content_text": "# Second Harvest business donation guidance\n\n## Provenance\nThis is a RELAY-authored summary of Second Harvest's public Donate Food webpage, reviewed on November 19, 2026. It is a paraphrase, not the complete original policy. The review date is not a publication date supplied by the organization.\n\n## Donor network\nSecond Harvest connects surplus from businesses across the food supply chain with nonprofit organizations throughout Canada. Its donor categories include agriculture, manufacturing, distribution, retail and food service.\n\n## Digital donation process\nThe Food Rescue App is offered through a website and mobile applications, with English and French support. Businesses register, describe the available food and specify when collection is needed. The service connects posted donations with local nonprofit organizations.\n\n## Donation exclusions\nThe page excludes food originating in people's homes, opened or unsealed packaged products, sushi, and previously served food exposed to public handling. This is a selected summary of exclusions, not a complete food-safety assessment.\n\n## RELAY interpretation limits\nInformation about the network must not be treated as a specific recipient's capacity or acceptance. A posting or a retrieved policy does not prove that pickup has been booked or that any particular food is suitable for donation."
+  },
+  {
+    "source_key": "foodsharing-ottawa-donor-guidance",
+    "title": "Foodsharing Ottawa donor guidance — RELAY curated summary",
+    "source_uri": "https://www.foodsharingottawa.com/donate",
+    "source_version": "2026-11-19-summary-v1",
+    "is_synthetic": false,
+    "content_text": "# Foodsharing Ottawa donor guidance\n\n## Provenance\nThis is a RELAY-authored summary of Foodsharing Ottawa's public donation webpage, reviewed on November 19, 2026. It is a paraphrase, not the complete original policy. The review date is not a publication date supplied by the organization.\n\n## Business participation\nFoodsharing Ottawa describes partnerships with food retailers, bakeries, hotels, restaurants and market vendors to redistribute unsold surplus. Its page describes volunteers sorting and collecting surplus from participating businesses at an arranged time.\n\n## Household route\nFor individuals and households, the page directs visitors to its Share it - Don't Toss it Facebook group. This is a different route from the business donor registration form.\n\n## Business registration information\nThe donor form requests the business name, a contact person's name, the food available, an estimated weekly amount expressed in boxes or weight, an email address and a telephone number.\n\n## RELAY interpretation limits\nThe page does not provide live volunteer availability or a confirmed appointment for a particular donation. RELAY must not infer that submitting information guarantees collection."
+  }
+]

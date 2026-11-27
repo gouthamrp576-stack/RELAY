@@ -337,3 +337,71 @@ Both experiments make live model requests. The terminal agent's memory lasts onl
 Exclude credentials, `.env`, API-key text files, installed environments, generated caches, and private database backups.
 
 Use `.env.example` for placeholders. Use synthetic data in demonstrations and tests.
+
+## Verified development milestone — November 27, 2026
+
+RELAY supports a browser-based, human-supervised surplus-food
+coordination workflow:
+
+1. Describe a donation through conversational AI intake.
+2. Review extracted details and supply missing information.
+3. Save and explicitly confirm the donation.
+4. Evaluate recipient requirements and capacity snapshots.
+5. Save a coordinator-reviewed recipient proposal.
+6. Record recipient acceptance, rejection, or cancellation.
+7. Record a driver and agreed pickup arrangement.
+8. Record collection and delivery with a persistent event history.
+
+The demonstrated transport reached `delivered`, revision 3, with
+separate scheduled, collected, and delivered events. The demonstration
+used a fictional recipient and simulated decisions and transport.
+
+### Verification
+
+Full automated suite:
+
+    python -m pytest -q --tb=short
+
+Recorded result: 167 passed, 1 warning in 8.54 seconds.
+
+The suite includes nine proposal and transport integration checks using
+the separate `relay_test` database.
+
+### Public-source RAG evaluation
+
+The development evaluation used 24 questions: 18 supported and six
+unsupported, against three curated public-source summaries.
+
+- Expected evidence within the top three results: 18/18.
+- Expected evidence at rank one: 17/18.
+- Unsupported-question abstention: 6/6.
+- Execution errors: 0.
+
+These measurements describe the development dataset. Citation and
+quotation checks do not independently establish factual correctness.
+
+### Running locally
+
+Backend:
+
+    python -m uvicorn backend.app.main:app --reload --host 127.0.0.1 --port 8000
+
+Frontend, in a separate terminal:
+
+    python -m streamlit run frontend/app.py
+
+Browser application: http://127.0.0.1:8501
+API documentation: http://127.0.0.1:8000/docs
+
+Apply database migrations before running the application:
+
+    python -m alembic upgrade head
+
+### Current limitations
+
+- Demonstrated recipient profiles and transport are fictional.
+- Public guidance does not supply live recipient capacity.
+- Coordinator names, decisions, and transport evidence are self-reported.
+- Capacity is not reserved, and drivers are not contacted automatically.
+- Multimodal intake, authentication, broader agent integration, and
+  production deployment remain outstanding.

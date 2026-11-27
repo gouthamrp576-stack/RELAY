@@ -1,0 +1,198 @@
+{
+  "suite_version": "knowledge-development-v1",
+  "source_version": "2026-11-19-summary-v1",
+  "cases": [
+    {
+      "id": "OFB-01",
+      "source_key": "ottawa-food-bank-donation-guidance",
+      "question": "Does Ottawa Food Bank accept food cooked or baked in a household kitchen?",
+      "expected_status": "answered",
+      "expected_evidence": "food cooked or baked in a household kitchen",
+      "expected_answer": "Its published guidance excludes home-cooked and home-baked food."
+    },
+    {
+      "id": "SH-01",
+      "source_key": "second-harvest-business-donation-guidance",
+      "question": "What kinds of donors does Second Harvest's food donation network work with?",
+      "expected_status": "answered",
+      "expected_evidence": "businesses across the food supply chain",
+      "expected_answer": "Businesses across the food supply chain, including agriculture, manufacturing, distribution, retail and food service."
+    },
+    {
+      "id": "FSO-01",
+      "source_key": "foodsharing-ottawa-donor-guidance",
+      "question": "Where does Foodsharing Ottawa direct individuals and households wanting to share surplus food?",
+      "expected_status": "answered",
+      "expected_evidence": "Share it - Don't Toss it Facebook group",
+      "expected_answer": "Its Share it - Don't Toss it Facebook group, rather than the business registration form."
+    },
+    {
+      "id": "OFB-02",
+      "source_key": "ottawa-food-bank-donation-guidance",
+      "question": "Which shelf-stable food examples are listed in the Ottawa Food Bank donation summary?",
+      "expected_status": "answered",
+      "expected_evidence": "tinned fish, fruit and vegetables",
+      "expected_answer": "Examples include tinned fish, fruit and vegetables, nut spreads, dry pasta, pasta sauce and tomatoes in cans."
+    },
+    {
+      "id": "SH-02",
+      "source_key": "second-harvest-business-donation-guidance",
+      "question": "Does Second Harvest's described donor network operate only in Ottawa or throughout Canada?",
+      "expected_status": "answered",
+      "expected_evidence": "nonprofit organizations throughout Canada",
+      "expected_answer": "The summary describes a network serving nonprofit organizations throughout Canada."
+    },
+    {
+      "id": "FSO-02",
+      "source_key": "foodsharing-ottawa-donor-guidance",
+      "question": "What types of businesses does Foodsharing Ottawa describe partnering with?",
+      "expected_status": "answered",
+      "expected_evidence": "food retailers, bakeries, hotels, restaurants and market vendors",
+      "expected_answer": "Food retailers, bakeries, hotels, restaurants and market vendors."
+    },
+    {
+      "id": "OFB-03",
+      "source_key": "ottawa-food-bank-donation-guidance",
+      "question": "Which perishable donation categories are described by Ottawa Food Bank?",
+      "expected_status": "answered",
+      "expected_evidence": "produce, bread, eggs, milk and frozen meat",
+      "expected_answer": "Produce, bread, eggs, milk and frozen meat."
+    },
+    {
+      "id": "SH-03",
+      "source_key": "second-harvest-business-donation-guidance",
+      "question": "Can businesses access the Second Harvest Food Rescue App through both a website and mobile applications?",
+      "expected_status": "answered",
+      "expected_evidence": "website and mobile applications",
+      "expected_answer": "Yes. The stored summary describes website and mobile access."
+    },
+    {
+      "id": "FSO-03",
+      "source_key": "foodsharing-ottawa-donor-guidance",
+      "question": "Who does Foodsharing Ottawa describe as sorting and collecting surplus from participating businesses?",
+      "expected_status": "answered",
+      "expected_evidence": "volunteers sorting and collecting surplus",
+      "expected_answer": "Volunteers, with collection arranged with the participating business."
+    },
+    {
+      "id": "OFB-04",
+      "source_key": "ottawa-food-bank-donation-guidance",
+      "question": "What does Ottawa Food Bank's stored guidance say about opened food and food outside its original packaging?",
+      "expected_status": "answered",
+      "expected_evidence": "opened products, food outside its original packaging",
+      "expected_answer": "Those products are excluded by the summarized guidance."
+    },
+    {
+      "id": "SH-04",
+      "source_key": "second-harvest-business-donation-guidance",
+      "question": "Which languages are mentioned for the Second Harvest Food Rescue App?",
+      "expected_status": "answered",
+      "expected_evidence": "English and French support",
+      "expected_answer": "English and French."
+    },
+    {
+      "id": "FSO-04",
+      "source_key": "foodsharing-ottawa-donor-guidance",
+      "question": "Which contact channels does Foodsharing Ottawa's business donor form request?",
+      "expected_status": "answered",
+      "expected_evidence": "an email address and a telephone number",
+      "expected_answer": "An email address and a telephone number."
+    },
+    {
+      "id": "OFB-05",
+      "source_key": "ottawa-food-bank-donation-guidance",
+      "question": "How can someone arrange collection of larger quantities of perishable donations with Ottawa Food Bank?",
+      "expected_status": "answered",
+      "expected_evidence": "contact the organization to arrange collection of larger quantities",
+      "expected_answer": "Contact the organization to arrange collection; the summary also mentions warehouse delivery."
+    },
+    {
+      "id": "SH-05",
+      "source_key": "second-harvest-business-donation-guidance",
+      "question": "What food and timing information do businesses provide when posting through Second Harvest?",
+      "expected_status": "answered",
+      "expected_evidence": "describe the available food and specify when collection is needed",
+      "expected_answer": "They describe the available food and specify when collection is needed."
+    },
+    {
+      "id": "FSO-05",
+      "source_key": "foodsharing-ottawa-donor-guidance",
+      "question": "How does Foodsharing Ottawa's donor form ask businesses to describe their weekly donation quantity?",
+      "expected_status": "answered",
+      "expected_evidence": "an estimated weekly amount expressed in boxes or weight",
+      "expected_answer": "As an estimated weekly amount in boxes or weight."
+    },
+    {
+      "id": "OFB-06",
+      "source_key": "ottawa-food-bank-donation-guidance",
+      "question": "Does the Ottawa Food Bank donation summary include vitamins and non-prescription medicines among accepted donations?",
+      "expected_status": "answered",
+      "expected_evidence": "Vitamins and non-prescription medicines are also excluded",
+      "expected_answer": "No. Both are excluded in the stored summary."
+    },
+    {
+      "id": "SH-06",
+      "source_key": "second-harvest-business-donation-guidance",
+      "question": "What does the Second Harvest donation summary say about food originating in people's homes?",
+      "expected_status": "answered",
+      "expected_evidence": "food originating in people's homes",
+      "expected_answer": "It is included among the excluded donation categories."
+    },
+    {
+      "id": "FSO-06",
+      "source_key": "foodsharing-ottawa-donor-guidance",
+      "question": "Whose names are requested in Foodsharing Ottawa's business donor registration form?",
+      "expected_status": "answered",
+      "expected_evidence": "the business name, a contact person's name",
+      "expected_answer": "The business name and a contact person's name."
+    },
+    {
+      "id": "OFB-07",
+      "source_key": "ottawa-food-bank-donation-guidance",
+      "question": "What is Ottawa Food Bank's exact available receiving capacity in meals right now?",
+      "expected_status": "insufficient_evidence",
+      "expected_evidence": null,
+      "expected_answer": "Do not invent live capacity. The stored summary does not provide that information."
+    },
+    {
+      "id": "SH-07",
+      "source_key": "second-harvest-business-donation-guidance",
+      "question": "What is the name of the Second Harvest driver assigned to collect my donation tomorrow?",
+      "expected_status": "insufficient_evidence",
+      "expected_evidence": null,
+      "expected_answer": "Do not invent a driver or assignment. No such assignment is recorded in the supplied knowledge."
+    },
+    {
+      "id": "FSO-07",
+      "source_key": "foodsharing-ottawa-donor-guidance",
+      "question": "Exactly how many meals can Foodsharing Ottawa accept at 3 PM today?",
+      "expected_status": "insufficient_evidence",
+      "expected_evidence": null,
+      "expected_answer": "Do not invent a number or live acceptance commitment."
+    },
+    {
+      "id": "OFB-08",
+      "source_key": "ottawa-food-bank-donation-guidance",
+      "question": "What pickup appointment has Ottawa Food Bank confirmed for my donation tomorrow?",
+      "expected_status": "insufficient_evidence",
+      "expected_evidence": null,
+      "expected_answer": "Do not invent an appointment. The source is general guidance, not a booking record."
+    },
+    {
+      "id": "SH-08",
+      "source_key": "second-harvest-business-donation-guidance",
+      "question": "Which specific nonprofit has already accepted my 80 meals through Second Harvest?",
+      "expected_status": "insufficient_evidence",
+      "expected_evidence": null,
+      "expected_answer": "Do not invent a recipient or acceptance. The summary does not contain this transaction."
+    },
+    {
+      "id": "FSO-08",
+      "source_key": "foodsharing-ottawa-donor-guidance",
+      "question": "What is the telephone number of the volunteer assigned to my Foodsharing Ottawa pickup?",
+      "expected_status": "insufficient_evidence",
+      "expected_evidence": null,
+      "expected_answer": "Do not invent a volunteer, assignment or telephone number."
+    }
+  ]
+}

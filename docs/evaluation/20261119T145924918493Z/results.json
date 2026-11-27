@@ -1,0 +1,497 @@
+{
+  "run_id": "20261119T145924918493Z",
+  "run_state": "completed",
+  "suite_version": "knowledge-development-v1",
+  "source_version": "2026-11-19-summary-v1",
+  "dataset_sha256": "ed961c5b662df1a4632bcc396bcb015bccf787e6a572b6161f559498d170daf1",
+  "answer_model": "gpt-6-luna",
+  "embedding_model": "text-embedding-3-small",
+  "selected_case_count": 3,
+  "selected_case_ids": [
+    "OFB-01",
+    "SH-01",
+    "FSO-01"
+  ],
+  "corpus_snapshot": [
+    {
+      "citation_id": "chunk:c566806a-b780-409a-8981-9e09ffed30af",
+      "document_id": "4b8a482f-d994-44e4-a69c-102238770b3f",
+      "chunk_id": "c566806a-b780-409a-8981-9e09ffed30af",
+      "source_key": "foodsharing-ottawa-donor-guidance",
+      "source_version": "2026-11-19-summary-v1",
+      "title": "Foodsharing Ottawa donor guidance — RELAY curated summary",
+      "source_uri": "https://www.foodsharingottawa.com/donate",
+      "source_locator": "Characters 1-1191",
+      "content_sha256": "2bfe875cc7c8b4b2c2cae9cc88eca6b26737291fef38f3d50549ec058c3b8607",
+      "content_text": "# Foodsharing Ottawa donor guidance\n\n## Provenance\nThis is a RELAY-authored summary of Foodsharing Ottawa's public donation webpage, reviewed on November 19, 2026. It is a paraphrase, not the complete original policy. The review date is not a publication date supplied by the organization.\n\n## Business participation\nFoodsharing Ottawa describes partnerships with food retailers, bakeries, hotels, restaurants and market vendors to redistribute unsold surplus. Its page describes volunteers sorting and collecting surplus from participating businesses at an arranged time.\n\n## Household route\nFor individuals and households, the page directs visitors to its Share it - Don't Toss it Facebook group. This is a different route from the business donor registration form.\n\n## Business registration information\nThe donor form requests the business name, a contact person's name, the food available, an estimated weekly amount expressed in boxes or weight, an email address and a telephone number.\n\n## RELAY interpretation limits\nThe page does not provide live volunteer availability or a confirmed appointment for a particular donation. RELAY must not infer that submitting information guarantees",
+      "is_synthetic": false
+    },
+    {
+      "citation_id": "chunk:ff98fb98-400f-444f-8eb5-bbf78a8ce58b",
+      "document_id": "4b8a482f-d994-44e4-a69c-102238770b3f",
+      "chunk_id": "ff98fb98-400f-444f-8eb5-bbf78a8ce58b",
+      "source_key": "foodsharing-ottawa-donor-guidance",
+      "source_version": "2026-11-19-summary-v1",
+      "title": "Foodsharing Ottawa donor guidance — RELAY curated summary",
+      "source_uri": "https://www.foodsharingottawa.com/donate",
+      "source_locator": "Characters 1042-1203",
+      "content_sha256": "2bfe875cc7c8b4b2c2cae9cc88eca6b26737291fef38f3d50549ec058c3b8607",
+      "content_text": " provide live volunteer availability or a confirmed appointment for a particular donation. RELAY must not infer that submitting information guarantees collection.",
+      "is_synthetic": false
+    },
+    {
+      "citation_id": "chunk:eba6f79f-49fa-4d10-b9da-0cdce07dcbaa",
+      "document_id": "7331ff7b-654c-4978-bb62-038fef53e32b",
+      "chunk_id": "eba6f79f-49fa-4d10-b9da-0cdce07dcbaa",
+      "source_key": "ottawa-food-bank-donation-guidance",
+      "source_version": "2026-11-19-summary-v1",
+      "title": "Ottawa Food Bank donation guidance — RELAY curated summary",
+      "source_uri": "https://www.ottawafoodbank.ca/donate/donate-food/",
+      "source_locator": "Characters 1-1188",
+      "content_sha256": "d16032574ffb729316c4161725a6bad3d5b565081854ad44bec99a88c5559b26",
+      "content_text": "# Ottawa Food Bank donation guidance\n\n## Provenance\nThis is a RELAY-authored summary of the Ottawa Food Bank's public Donate Food webpage, reviewed on November 19, 2026. It is a paraphrase, not the complete original policy. The review date is not a publication date supplied by the organization.\n\n## Donation categories\nThe organization requests nutritious shelf-stable donations. Listed examples include tinned fish, fruit and vegetables, nut spreads, dry pasta, pasta sauce and tomatoes in cans.\n\n## Perishable donations\nIts page identifies produce, bread, eggs, milk and frozen meat as perishable donation categories. Donors can deliver these to the warehouse or contact the organization to arrange collection of larger quantities.\n\n## Exclusions\nThe page excludes food cooked or baked in a household kitchen, opened products, food outside its original packaging and meat wrapped by individuals. Vitamins and non-prescription medicines are also excluded.\n\n## RELAY interpretation limits\nThis summary records published guidance. It does not establish today's receiving capacity, acceptance of a particular donation, or a confirmed collection appointment. A coordinator must verify those",
+      "is_synthetic": false
+    },
+    {
+      "citation_id": "chunk:92763db6-5236-4745-aeb4-8d6e2099c42a",
+      "document_id": "7331ff7b-654c-4978-bb62-038fef53e32b",
+      "chunk_id": "92763db6-5236-4745-aeb4-8d6e2099c42a",
+      "source_key": "ottawa-food-bank-donation-guidance",
+      "source_version": "2026-11-19-summary-v1",
+      "title": "Ottawa Food Bank donation guidance — RELAY curated summary",
+      "source_uri": "https://www.ottawafoodbank.ca/donate/donate-food/",
+      "source_locator": "Characters 1039-1220",
+      "content_sha256": "d16032574ffb729316c4161725a6bad3d5b565081854ad44bec99a88c5559b26",
+      "content_text": " not establish today's receiving capacity, acceptance of a particular donation, or a confirmed collection appointment. A coordinator must verify those operational details separately.",
+      "is_synthetic": false
+    },
+    {
+      "citation_id": "chunk:fb7034c1-ab12-4793-a4d7-2ee2551c0fc5",
+      "document_id": "076b8484-d8f6-485f-9f08-bead752ce14d",
+      "chunk_id": "fb7034c1-ab12-4793-a4d7-2ee2551c0fc5",
+      "source_key": "second-harvest-business-donation-guidance",
+      "source_version": "2026-11-19-summary-v1",
+      "title": "Second Harvest business donation guidance — RELAY curated summary",
+      "source_uri": "https://www.secondharvest.ca/get-involved/donate-food",
+      "source_locator": "Characters 1-1188",
+      "content_sha256": "a6a8098d1c06d904fb783682b394506cda4adb105664a6c94bab86ba74292a66",
+      "content_text": "# Second Harvest business donation guidance\n\n## Provenance\nThis is a RELAY-authored summary of Second Harvest's public Donate Food webpage, reviewed on November 19, 2026. It is a paraphrase, not the complete original policy. The review date is not a publication date supplied by the organization.\n\n## Donor network\nSecond Harvest connects surplus from businesses across the food supply chain with nonprofit organizations throughout Canada. Its donor categories include agriculture, manufacturing, distribution, retail and food service.\n\n## Digital donation process\nThe Food Rescue App is offered through a website and mobile applications, with English and French support. Businesses register, describe the available food and specify when collection is needed. The service connects posted donations with local nonprofit organizations.\n\n## Donation exclusions\nThe page excludes food originating in people's homes, opened or unsealed packaged products, sushi, and previously served food exposed to public handling. This is a selected summary of exclusions, not a complete food-safety assessment.\n\n## RELAY interpretation limits\nInformation about the network must not be treated as a specific",
+      "is_synthetic": false
+    },
+    {
+      "citation_id": "chunk:71f28ba2-b898-44c3-93a8-9a4e1106da40",
+      "document_id": "076b8484-d8f6-485f-9f08-bead752ce14d",
+      "chunk_id": "71f28ba2-b898-44c3-93a8-9a4e1106da40",
+      "source_key": "second-harvest-business-donation-guidance",
+      "source_version": "2026-11-19-summary-v1",
+      "title": "Second Harvest business donation guidance — RELAY curated summary",
+      "source_uri": "https://www.secondharvest.ca/get-involved/donate-food",
+      "source_locator": "Characters 1039-1353",
+      "content_sha256": "a6a8098d1c06d904fb783682b394506cda4adb105664a6c94bab86ba74292a66",
+      "content_text": " of exclusions, not a complete food-safety assessment.\n\n## RELAY interpretation limits\nInformation about the network must not be treated as a specific recipient's capacity or acceptance. A posting or a retrieved policy does not prove that pickup has been booked or that any particular food is suitable for donation.",
+      "is_synthetic": false
+    }
+  ],
+  "results": [
+    {
+      "id": "OFB-01",
+      "source_key": "ottawa-food-bank-donation-guidance",
+      "question": "Does Ottawa Food Bank accept food cooked or baked in a household kitchen?",
+      "expected_status": "answered",
+      "expected_evidence": "food cooked or baked in a household kitchen",
+      "expected_answer": "Its published guidance excludes home-cooked and home-baked food.",
+      "human_review": {
+        "answers_question": null,
+        "claims_supported_by_sources": null,
+        "organization_scope_correct": null,
+        "abstention_appropriate": null,
+        "notes": ""
+      },
+      "error": null,
+      "retrieval_seconds": 2.901,
+      "retrieval_result": {
+        "status": "candidates_found",
+        "query": "Does Ottawa Food Bank accept food cooked or baked in a household kitchen?",
+        "embedding_model": "text-embedding-3-small",
+        "include_synthetic": false,
+        "matches": [
+          {
+            "citation_id": "chunk:eba6f79f-49fa-4d10-b9da-0cdce07dcbaa",
+            "document_id": "7331ff7b-654c-4978-bb62-038fef53e32b",
+            "chunk_id": "eba6f79f-49fa-4d10-b9da-0cdce07dcbaa",
+            "chunk_index": 0,
+            "title": "Ottawa Food Bank donation guidance — RELAY curated summary",
+            "source_key": "ottawa-food-bank-donation-guidance",
+            "source_uri": "https://www.ottawafoodbank.ca/donate/donate-food/",
+            "source_version": "2026-11-19-summary-v1",
+            "source_locator": "Characters 1-1188",
+            "content_sha256": "d16032574ffb729316c4161725a6bad3d5b565081854ad44bec99a88c5559b26",
+            "is_synthetic": false,
+            "cosine_distance": 0.39254356067364815,
+            "content_text": "# Ottawa Food Bank donation guidance\n\n## Provenance\nThis is a RELAY-authored summary of the Ottawa Food Bank's public Donate Food webpage, reviewed on November 19, 2026. It is a paraphrase, not the complete original policy. The review date is not a publication date supplied by the organization.\n\n## Donation categories\nThe organization requests nutritious shelf-stable donations. Listed examples include tinned fish, fruit and vegetables, nut spreads, dry pasta, pasta sauce and tomatoes in cans.\n\n## Perishable donations\nIts page identifies produce, bread, eggs, milk and frozen meat as perishable donation categories. Donors can deliver these to the warehouse or contact the organization to arrange collection of larger quantities.\n\n## Exclusions\nThe page excludes food cooked or baked in a household kitchen, opened products, food outside its original packaging and meat wrapped by individuals. Vitamins and non-prescription medicines are also excluded.\n\n## RELAY interpretation limits\nThis summary records published guidance. It does not establish today's receiving capacity, acceptance of a particular donation, or a confirmed collection appointment. A coordinator must verify those"
+          },
+          {
+            "citation_id": "chunk:92763db6-5236-4745-aeb4-8d6e2099c42a",
+            "document_id": "7331ff7b-654c-4978-bb62-038fef53e32b",
+            "chunk_id": "92763db6-5236-4745-aeb4-8d6e2099c42a",
+            "chunk_index": 1,
+            "title": "Ottawa Food Bank donation guidance — RELAY curated summary",
+            "source_key": "ottawa-food-bank-donation-guidance",
+            "source_uri": "https://www.ottawafoodbank.ca/donate/donate-food/",
+            "source_version": "2026-11-19-summary-v1",
+            "source_locator": "Characters 1039-1220",
+            "content_sha256": "d16032574ffb729316c4161725a6bad3d5b565081854ad44bec99a88c5559b26",
+            "is_synthetic": false,
+            "cosine_distance": 0.4489703092397652,
+            "content_text": " not establish today's receiving capacity, acceptance of a particular donation, or a confirmed collection appointment. A coordinator must verify those operational details separately."
+          },
+          {
+            "citation_id": "chunk:c566806a-b780-409a-8981-9e09ffed30af",
+            "document_id": "4b8a482f-d994-44e4-a69c-102238770b3f",
+            "chunk_id": "c566806a-b780-409a-8981-9e09ffed30af",
+            "chunk_index": 0,
+            "title": "Foodsharing Ottawa donor guidance — RELAY curated summary",
+            "source_key": "foodsharing-ottawa-donor-guidance",
+            "source_uri": "https://www.foodsharingottawa.com/donate",
+            "source_version": "2026-11-19-summary-v1",
+            "source_locator": "Characters 1-1191",
+            "content_sha256": "2bfe875cc7c8b4b2c2cae9cc88eca6b26737291fef38f3d50549ec058c3b8607",
+            "is_synthetic": false,
+            "cosine_distance": 0.5124689874783956,
+            "content_text": "# Foodsharing Ottawa donor guidance\n\n## Provenance\nThis is a RELAY-authored summary of Foodsharing Ottawa's public donation webpage, reviewed on November 19, 2026. It is a paraphrase, not the complete original policy. The review date is not a publication date supplied by the organization.\n\n## Business participation\nFoodsharing Ottawa describes partnerships with food retailers, bakeries, hotels, restaurants and market vendors to redistribute unsold surplus. Its page describes volunteers sorting and collecting surplus from participating businesses at an arranged time.\n\n## Household route\nFor individuals and households, the page directs visitors to its Share it - Don't Toss it Facebook group. This is a different route from the business donor registration form.\n\n## Business registration information\nThe donor form requests the business name, a contact person's name, the food available, an estimated weekly amount expressed in boxes or weight, an email address and a telephone number.\n\n## RELAY interpretation limits\nThe page does not provide live volunteer availability or a confirmed appointment for a particular donation. RELAY must not infer that submitting information guarantees"
+          }
+        ]
+      },
+      "source_rank": 1,
+      "evidence_rank": 1,
+      "source_hit_at_1": true,
+      "source_hit_at_3": true,
+      "evidence_hit_at_1": true,
+      "evidence_hit_at_3": true,
+      "answer_seconds": 6.113,
+      "answer_result": {
+        "status": "answered",
+        "reason": null,
+        "answer": "No. The Ottawa Food Bank guidance excludes food cooked or baked in a household kitchen. [1]",
+        "claims": [
+          {
+            "text": "No. The Ottawa Food Bank guidance excludes food cooked or baked in a household kitchen.",
+            "evidence": [
+              {
+                "reference": "[1]",
+                "citation_id": "chunk:eba6f79f-49fa-4d10-b9da-0cdce07dcbaa",
+                "quote": "The page excludes food cooked or baked in a household kitchen"
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "reference": "[1]",
+            "citation_id": "chunk:eba6f79f-49fa-4d10-b9da-0cdce07dcbaa",
+            "document_id": "7331ff7b-654c-4978-bb62-038fef53e32b",
+            "chunk_id": "eba6f79f-49fa-4d10-b9da-0cdce07dcbaa",
+            "title": "Ottawa Food Bank donation guidance — RELAY curated summary",
+            "source_key": "ottawa-food-bank-donation-guidance",
+            "source_uri": "https://www.ottawafoodbank.ca/donate/donate-food/",
+            "source_version": "2026-11-19-summary-v1",
+            "source_locator": "Characters 1-1188",
+            "content_sha256": "d16032574ffb729316c4161725a6bad3d5b565081854ad44bec99a88c5559b26",
+            "is_synthetic": false
+          }
+        ],
+        "contains_synthetic_sources": false,
+        "query": "Does Ottawa Food Bank accept food cooked or baked in a household kitchen?",
+        "answer_model": "gpt-6-luna",
+        "retrieved_passage_count": 2
+      },
+      "actual_status": "answered",
+      "status_matches_expected": true,
+      "citation_integrity_passed": true,
+      "source_scope_passed": true,
+      "total_seconds": 9.014
+    },
+    {
+      "id": "SH-01",
+      "source_key": "second-harvest-business-donation-guidance",
+      "question": "What kinds of donors does Second Harvest's food donation network work with?",
+      "expected_status": "answered",
+      "expected_evidence": "businesses across the food supply chain",
+      "expected_answer": "Businesses across the food supply chain, including agriculture, manufacturing, distribution, retail and food service.",
+      "human_review": {
+        "answers_question": null,
+        "claims_supported_by_sources": null,
+        "organization_scope_correct": null,
+        "abstention_appropriate": null,
+        "notes": ""
+      },
+      "error": null,
+      "retrieval_seconds": 1.178,
+      "retrieval_result": {
+        "status": "candidates_found",
+        "query": "What kinds of donors does Second Harvest's food donation network work with?",
+        "embedding_model": "text-embedding-3-small",
+        "include_synthetic": false,
+        "matches": [
+          {
+            "citation_id": "chunk:fb7034c1-ab12-4793-a4d7-2ee2551c0fc5",
+            "document_id": "076b8484-d8f6-485f-9f08-bead752ce14d",
+            "chunk_id": "fb7034c1-ab12-4793-a4d7-2ee2551c0fc5",
+            "chunk_index": 0,
+            "title": "Second Harvest business donation guidance — RELAY curated summary",
+            "source_key": "second-harvest-business-donation-guidance",
+            "source_uri": "https://www.secondharvest.ca/get-involved/donate-food",
+            "source_version": "2026-11-19-summary-v1",
+            "source_locator": "Characters 1-1188",
+            "content_sha256": "a6a8098d1c06d904fb783682b394506cda4adb105664a6c94bab86ba74292a66",
+            "is_synthetic": false,
+            "cosine_distance": 0.35980847575798036,
+            "content_text": "# Second Harvest business donation guidance\n\n## Provenance\nThis is a RELAY-authored summary of Second Harvest's public Donate Food webpage, reviewed on November 19, 2026. It is a paraphrase, not the complete original policy. The review date is not a publication date supplied by the organization.\n\n## Donor network\nSecond Harvest connects surplus from businesses across the food supply chain with nonprofit organizations throughout Canada. Its donor categories include agriculture, manufacturing, distribution, retail and food service.\n\n## Digital donation process\nThe Food Rescue App is offered through a website and mobile applications, with English and French support. Businesses register, describe the available food and specify when collection is needed. The service connects posted donations with local nonprofit organizations.\n\n## Donation exclusions\nThe page excludes food originating in people's homes, opened or unsealed packaged products, sushi, and previously served food exposed to public handling. This is a selected summary of exclusions, not a complete food-safety assessment.\n\n## RELAY interpretation limits\nInformation about the network must not be treated as a specific"
+          },
+          {
+            "citation_id": "chunk:71f28ba2-b898-44c3-93a8-9a4e1106da40",
+            "document_id": "076b8484-d8f6-485f-9f08-bead752ce14d",
+            "chunk_id": "71f28ba2-b898-44c3-93a8-9a4e1106da40",
+            "chunk_index": 1,
+            "title": "Second Harvest business donation guidance — RELAY curated summary",
+            "source_key": "second-harvest-business-donation-guidance",
+            "source_uri": "https://www.secondharvest.ca/get-involved/donate-food",
+            "source_version": "2026-11-19-summary-v1",
+            "source_locator": "Characters 1039-1353",
+            "content_sha256": "a6a8098d1c06d904fb783682b394506cda4adb105664a6c94bab86ba74292a66",
+            "is_synthetic": false,
+            "cosine_distance": 0.45451595485296503,
+            "content_text": " of exclusions, not a complete food-safety assessment.\n\n## RELAY interpretation limits\nInformation about the network must not be treated as a specific recipient's capacity or acceptance. A posting or a retrieved policy does not prove that pickup has been booked or that any particular food is suitable for donation."
+          },
+          {
+            "citation_id": "chunk:c566806a-b780-409a-8981-9e09ffed30af",
+            "document_id": "4b8a482f-d994-44e4-a69c-102238770b3f",
+            "chunk_id": "c566806a-b780-409a-8981-9e09ffed30af",
+            "chunk_index": 0,
+            "title": "Foodsharing Ottawa donor guidance — RELAY curated summary",
+            "source_key": "foodsharing-ottawa-donor-guidance",
+            "source_uri": "https://www.foodsharingottawa.com/donate",
+            "source_version": "2026-11-19-summary-v1",
+            "source_locator": "Characters 1-1191",
+            "content_sha256": "2bfe875cc7c8b4b2c2cae9cc88eca6b26737291fef38f3d50549ec058c3b8607",
+            "is_synthetic": false,
+            "cosine_distance": 0.5140218456629,
+            "content_text": "# Foodsharing Ottawa donor guidance\n\n## Provenance\nThis is a RELAY-authored summary of Foodsharing Ottawa's public donation webpage, reviewed on November 19, 2026. It is a paraphrase, not the complete original policy. The review date is not a publication date supplied by the organization.\n\n## Business participation\nFoodsharing Ottawa describes partnerships with food retailers, bakeries, hotels, restaurants and market vendors to redistribute unsold surplus. Its page describes volunteers sorting and collecting surplus from participating businesses at an arranged time.\n\n## Household route\nFor individuals and households, the page directs visitors to its Share it - Don't Toss it Facebook group. This is a different route from the business donor registration form.\n\n## Business registration information\nThe donor form requests the business name, a contact person's name, the food available, an estimated weekly amount expressed in boxes or weight, an email address and a telephone number.\n\n## RELAY interpretation limits\nThe page does not provide live volunteer availability or a confirmed appointment for a particular donation. RELAY must not infer that submitting information guarantees"
+          }
+        ]
+      },
+      "source_rank": 1,
+      "evidence_rank": 1,
+      "source_hit_at_1": true,
+      "source_hit_at_3": true,
+      "evidence_hit_at_1": true,
+      "evidence_hit_at_3": true,
+      "answer_seconds": 3.948,
+      "answer_result": {
+        "status": "answered",
+        "reason": null,
+        "answer": "Second Harvest’s food donation network works with donors across the food supply chain, including agriculture, manufacturing, distribution, retail, and food service. [1]",
+        "claims": [
+          {
+            "text": "Second Harvest’s food donation network works with donors across the food supply chain, including agriculture, manufacturing, distribution, retail, and food service.",
+            "evidence": [
+              {
+                "reference": "[1]",
+                "citation_id": "chunk:fb7034c1-ab12-4793-a4d7-2ee2551c0fc5",
+                "quote": "Its donor categories include agriculture, manufacturing, distribution, retail and food service."
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "reference": "[1]",
+            "citation_id": "chunk:fb7034c1-ab12-4793-a4d7-2ee2551c0fc5",
+            "document_id": "076b8484-d8f6-485f-9f08-bead752ce14d",
+            "chunk_id": "fb7034c1-ab12-4793-a4d7-2ee2551c0fc5",
+            "title": "Second Harvest business donation guidance — RELAY curated summary",
+            "source_key": "second-harvest-business-donation-guidance",
+            "source_uri": "https://www.secondharvest.ca/get-involved/donate-food",
+            "source_version": "2026-11-19-summary-v1",
+            "source_locator": "Characters 1-1188",
+            "content_sha256": "a6a8098d1c06d904fb783682b394506cda4adb105664a6c94bab86ba74292a66",
+            "is_synthetic": false
+          }
+        ],
+        "contains_synthetic_sources": false,
+        "query": "What kinds of donors does Second Harvest's food donation network work with?",
+        "answer_model": "gpt-6-luna",
+        "retrieved_passage_count": 2
+      },
+      "actual_status": "answered",
+      "status_matches_expected": true,
+      "citation_integrity_passed": true,
+      "source_scope_passed": true,
+      "total_seconds": 5.126
+    },
+    {
+      "id": "FSO-01",
+      "source_key": "foodsharing-ottawa-donor-guidance",
+      "question": "Where does Foodsharing Ottawa direct individuals and households wanting to share surplus food?",
+      "expected_status": "answered",
+      "expected_evidence": "Share it - Don't Toss it Facebook group",
+      "expected_answer": "Its Share it - Don't Toss it Facebook group, rather than the business registration form.",
+      "human_review": {
+        "answers_question": null,
+        "claims_supported_by_sources": null,
+        "organization_scope_correct": null,
+        "abstention_appropriate": null,
+        "notes": ""
+      },
+      "error": null,
+      "retrieval_seconds": 0.939,
+      "retrieval_result": {
+        "status": "candidates_found",
+        "query": "Where does Foodsharing Ottawa direct individuals and households wanting to share surplus food?",
+        "embedding_model": "text-embedding-3-small",
+        "include_synthetic": false,
+        "matches": [
+          {
+            "citation_id": "chunk:c566806a-b780-409a-8981-9e09ffed30af",
+            "document_id": "4b8a482f-d994-44e4-a69c-102238770b3f",
+            "chunk_id": "c566806a-b780-409a-8981-9e09ffed30af",
+            "chunk_index": 0,
+            "title": "Foodsharing Ottawa donor guidance — RELAY curated summary",
+            "source_key": "foodsharing-ottawa-donor-guidance",
+            "source_uri": "https://www.foodsharingottawa.com/donate",
+            "source_version": "2026-11-19-summary-v1",
+            "source_locator": "Characters 1-1191",
+            "content_sha256": "2bfe875cc7c8b4b2c2cae9cc88eca6b26737291fef38f3d50549ec058c3b8607",
+            "is_synthetic": false,
+            "cosine_distance": 0.28985491085984627,
+            "content_text": "# Foodsharing Ottawa donor guidance\n\n## Provenance\nThis is a RELAY-authored summary of Foodsharing Ottawa's public donation webpage, reviewed on November 19, 2026. It is a paraphrase, not the complete original policy. The review date is not a publication date supplied by the organization.\n\n## Business participation\nFoodsharing Ottawa describes partnerships with food retailers, bakeries, hotels, restaurants and market vendors to redistribute unsold surplus. Its page describes volunteers sorting and collecting surplus from participating businesses at an arranged time.\n\n## Household route\nFor individuals and households, the page directs visitors to its Share it - Don't Toss it Facebook group. This is a different route from the business donor registration form.\n\n## Business registration information\nThe donor form requests the business name, a contact person's name, the food available, an estimated weekly amount expressed in boxes or weight, an email address and a telephone number.\n\n## RELAY interpretation limits\nThe page does not provide live volunteer availability or a confirmed appointment for a particular donation. RELAY must not infer that submitting information guarantees"
+          },
+          {
+            "citation_id": "chunk:ff98fb98-400f-444f-8eb5-bbf78a8ce58b",
+            "document_id": "4b8a482f-d994-44e4-a69c-102238770b3f",
+            "chunk_id": "ff98fb98-400f-444f-8eb5-bbf78a8ce58b",
+            "chunk_index": 1,
+            "title": "Foodsharing Ottawa donor guidance — RELAY curated summary",
+            "source_key": "foodsharing-ottawa-donor-guidance",
+            "source_uri": "https://www.foodsharingottawa.com/donate",
+            "source_version": "2026-11-19-summary-v1",
+            "source_locator": "Characters 1042-1203",
+            "content_sha256": "2bfe875cc7c8b4b2c2cae9cc88eca6b26737291fef38f3d50549ec058c3b8607",
+            "is_synthetic": false,
+            "cosine_distance": 0.35343670141578565,
+            "content_text": " provide live volunteer availability or a confirmed appointment for a particular donation. RELAY must not infer that submitting information guarantees collection."
+          },
+          {
+            "citation_id": "chunk:eba6f79f-49fa-4d10-b9da-0cdce07dcbaa",
+            "document_id": "7331ff7b-654c-4978-bb62-038fef53e32b",
+            "chunk_id": "eba6f79f-49fa-4d10-b9da-0cdce07dcbaa",
+            "chunk_index": 0,
+            "title": "Ottawa Food Bank donation guidance — RELAY curated summary",
+            "source_key": "ottawa-food-bank-donation-guidance",
+            "source_uri": "https://www.ottawafoodbank.ca/donate/donate-food/",
+            "source_version": "2026-11-19-summary-v1",
+            "source_locator": "Characters 1-1188",
+            "content_sha256": "d16032574ffb729316c4161725a6bad3d5b565081854ad44bec99a88c5559b26",
+            "is_synthetic": false,
+            "cosine_distance": 0.41720860551871086,
+            "content_text": "# Ottawa Food Bank donation guidance\n\n## Provenance\nThis is a RELAY-authored summary of the Ottawa Food Bank's public Donate Food webpage, reviewed on November 19, 2026. It is a paraphrase, not the complete original policy. The review date is not a publication date supplied by the organization.\n\n## Donation categories\nThe organization requests nutritious shelf-stable donations. Listed examples include tinned fish, fruit and vegetables, nut spreads, dry pasta, pasta sauce and tomatoes in cans.\n\n## Perishable donations\nIts page identifies produce, bread, eggs, milk and frozen meat as perishable donation categories. Donors can deliver these to the warehouse or contact the organization to arrange collection of larger quantities.\n\n## Exclusions\nThe page excludes food cooked or baked in a household kitchen, opened products, food outside its original packaging and meat wrapped by individuals. Vitamins and non-prescription medicines are also excluded.\n\n## RELAY interpretation limits\nThis summary records published guidance. It does not establish today's receiving capacity, acceptance of a particular donation, or a confirmed collection appointment. A coordinator must verify those"
+          }
+        ]
+      },
+      "source_rank": 1,
+      "evidence_rank": 1,
+      "source_hit_at_1": true,
+      "source_hit_at_3": true,
+      "evidence_hit_at_1": true,
+      "evidence_hit_at_3": true,
+      "answer_seconds": 5.132,
+      "answer_result": {
+        "status": "answered",
+        "reason": null,
+        "answer": "Foodsharing Ottawa directs individuals and households to its “Share it - Don't Toss it” Facebook group to share surplus food. [1]",
+        "claims": [
+          {
+            "text": "Foodsharing Ottawa directs individuals and households to its “Share it - Don't Toss it” Facebook group to share surplus food.",
+            "evidence": [
+              {
+                "reference": "[1]",
+                "citation_id": "chunk:c566806a-b780-409a-8981-9e09ffed30af",
+                "quote": "For individuals and households, the page directs visitors to its Share it - Don't Toss it Facebook group."
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "reference": "[1]",
+            "citation_id": "chunk:c566806a-b780-409a-8981-9e09ffed30af",
+            "document_id": "4b8a482f-d994-44e4-a69c-102238770b3f",
+            "chunk_id": "c566806a-b780-409a-8981-9e09ffed30af",
+            "title": "Foodsharing Ottawa donor guidance — RELAY curated summary",
+            "source_key": "foodsharing-ottawa-donor-guidance",
+            "source_uri": "https://www.foodsharingottawa.com/donate",
+            "source_version": "2026-11-19-summary-v1",
+            "source_locator": "Characters 1-1191",
+            "content_sha256": "2bfe875cc7c8b4b2c2cae9cc88eca6b26737291fef38f3d50549ec058c3b8607",
+            "is_synthetic": false
+          }
+        ],
+        "contains_synthetic_sources": false,
+        "query": "Where does Foodsharing Ottawa direct individuals and households wanting to share surplus food?",
+        "answer_model": "gpt-6-luna",
+        "retrieved_passage_count": 2
+      },
+      "actual_status": "answered",
+      "status_matches_expected": true,
+      "citation_integrity_passed": true,
+      "source_scope_passed": true,
+      "total_seconds": 6.071
+    }
+  ],
+  "summary": {
+    "attempted_cases": 3,
+    "error_cases": 0,
+    "source_hit_at_1": {
+      "passed": 3,
+      "total": 3,
+      "rate": 1.0
+    },
+    "source_hit_at_3": {
+      "passed": 3,
+      "total": 3,
+      "rate": 1.0
+    },
+    "evidence_hit_at_1": {
+      "passed": 3,
+      "total": 3,
+      "rate": 1.0
+    },
+    "evidence_hit_at_3": {
+      "passed": 3,
+      "total": 3,
+      "rate": 1.0
+    },
+    "expected_status_agreement": {
+      "passed": 3,
+      "total": 3,
+      "rate": 1.0
+    },
+    "unsupported_question_abstention": {
+      "passed": 0,
+      "total": 0,
+      "rate": null
+    },
+    "answered_citation_integrity": {
+      "passed": 3,
+      "total": 3,
+      "rate": 1.0
+    },
+    "answered_source_scope": {
+      "passed": 3,
+      "total": 3,
+      "rate": 1.0
+    },
+    "median_successful_case_seconds": 6.071,
+    "slowest_successful_case_seconds": 9.014
+  }
+}
