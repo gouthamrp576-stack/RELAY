@@ -8,6 +8,7 @@ import streamlit as st
 from frontend.api_client import RelayAPIError, api_request
 from frontend.matching_panel import show_recipient_matching
 from frontend.proposal_panel import show_proposal_workflow
+from frontend.photo_intake_panel import show_photo_intake
 
 
 st.set_page_config(
@@ -250,7 +251,8 @@ def donation_page():
                 "Refresh the conversation first. Then copy and resend "
                 "the message if it is still needed."
             )
-
+            
+    show_photo_intake()
     prompt = st.chat_input(
         "Describe your food, answer a question, or correct a detail…",
         max_chars=2000,
