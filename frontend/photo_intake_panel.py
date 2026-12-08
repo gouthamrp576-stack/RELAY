@@ -21,6 +21,7 @@ def show_photo_intake():
             photo = st.file_uploader(
                 "Donation photo",
                 type=["jpg", "jpeg", "png"],
+                max_upload_size=8,
                 help="JPEG or PNG, up to 8 MiB.",
             )
             note = st.text_area("Donor note (optional)", max_chars=2000)
